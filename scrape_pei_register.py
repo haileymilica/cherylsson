@@ -79,7 +79,7 @@ def find_next_control(page):
 
 
 def extract_detail(page, record_id):
-    """IS THIS HACKING THE GOVERNMENT -not if its publicly availiable milica ur not that cool-"""
+
     url = DETAIL_PREFIX + record_id
 
     page.goto(url, wait_until="domcontentloaded")
