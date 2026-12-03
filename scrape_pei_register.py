@@ -4,6 +4,8 @@ from pathlib import Path
 
 folder = Path(__file__).parent
 
+# the purpose of this code block was to search the PEI historical registry and then create a csv with the data after, i ran into a lot of issues though
+# the pei website thought my code was a robot and yeah
 
 canada = pd.read_csv(folder / "Canada_Architectural_Styles.csv")
 usa = pd.read_csv(folder / "US_Architectural_Styles.csv")
