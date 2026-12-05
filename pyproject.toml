@@ -1,0 +1,14 @@
+[project]
+name = "cherylsson"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "pandas>=3.1.2",
+]
+
+[dependency-groups]
+dev = [
+    "pandas-stubs>=3.1.2.261202",
+]
